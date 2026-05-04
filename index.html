@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pro Currency Converter</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- LEFT INFO PANEL -->
+    <div class="info-panel">
+      <h2>💱 FX Converter</h2>
+      <p>Real-time style UI demo</p>
+
+      <div class="info-box">
+        <h3>Features</h3>
+        <ul>
+          <li>✔ Live-style converter UI</li>
+          <li>✔ Auto flag switching</li>
+          <li>✔ Swap currencies</li>
+          <li>✔ History tracking</li>
+        </ul>
+      </div>
+
+      <div class="note">
+        Built with HTML • CSS • JS
+      </div>
+    </div>
+
+    <!-- RIGHT CONVERTER -->
+    <div class="card">
+
+      <h1>Currency Converter</h1>
+
+      <input type="number" id="amount" placeholder="Enter amount"/>
+
+      <!-- FROM -->
+      <div class="box">
+        <img id="fromFlag" src="https://flagcdn.com/w40/us.png"/>
+        <select id="fromCurrency" onchange="updateFlags()">
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="AUD">AUD</option>
+          <option value="VND">VND</option>
+        </select>
+      </div>
+
+      <!-- SWAP -->
+      <button class="swap-btn" onclick="swapCurrencies()">⇅ Swap</button>
+
+      <!-- TO -->
+      <div class="box">
+        <img id="toFlag" src="https://flagcdn.com/w40/vn.png"/>
+        <select id="toCurrency" onchange="updateFlags()">
+          <option value="VND">VND</option>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="AUD">AUD</option>
+        </select>
+      </div>
+
+      <button class="convert-btn" onclick="convert()">Convert</button>
+
+      <div class="result" id="result">Result</div>
+
+      <div class="history">
+        <h3>History</h3>
+        <ul id="historyList"></ul>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
